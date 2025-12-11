@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Raj Dattatray Gogawale
 
-🎯 **Aspiring Associate Software Engineer (ASE)**  
+🎯 **Aspiring Software Engineer**  
 💻 **Full-Stack Developer | MERN | Java | SQL**  
 🚀 Passionate about building scalable applications and solving real-world problems.
 
