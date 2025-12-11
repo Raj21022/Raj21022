@@ -35,15 +35,6 @@ Web interface to manage animals, caretakers, and adoption workflows.
 #### 🔹 AR-Based Indoor Navigation System
 Built using AR and LiDAR to help users navigate indoor environments.
 
----
-
-### 📊 GitHub Stats
-![Raj's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Raj21022&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Raj21022&layout=compact&theme=tokyonight)
-
----
-
 ### 🤝 Connect With Me
 📧 **Email:** rajgogawale44@gmail.com  
 🔗 **LinkedIn:** (https://www.linkedin.com/in/raj-g-b72951276/) 
