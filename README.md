@@ -1,44 +1,102 @@
-## Hi there 👋 I'm Raj Dattatray Gogawale
+# 👋 Hi, I’m Raj Dattatray Gogawale
 
-🎯 **Aspiring Software Engineer**  
-💻 **Full-Stack Developer | MERN | Java | SQL**  
+🎯 **Aspiring Software Engineer | Backend & Full-Stack Developer**  
+💻 **Java • Spring Boot • React • PostgreSQL • MERN**  
 🚀 Passionate about building scalable applications and solving real-world problems.
 
 ---
 
-### 🚀 About Me
-- 🔭 I’m currently working on improving my **full-stack and backend development** skills.  
-- 🌱 Learning more about **Cloud Computing, System Design, and Advanced Java concepts**.  
-- 👯 Looking to collaborate on **open-source full-stack projects**.  
-- 💬 Ask me about **Java, MERN Stack, REST APIs, Databases, and Problem-Solving**.  
-- 📫 How to reach me: **rajgogawale44@gmail.com**  
-- ⚡ Fun fact: I enjoy **calisthenics, aquascaping**, and exploring creative tech ideas.
+## 🧠 About Me
+- 🔭 Focused on strengthening **backend and full-stack engineering skills**
+- 🌱 Learning **System Design, Cloud fundamentals, and Advanced Java**
+- 🧩 Enjoy solving **DSA problems** and designing clean, maintainable APIs
+- 🤝 Open to collaborating on **open-source and backend-heavy projects**
+- ⚡ Outside tech: **calisthenics, aquascaping**, and creative engineering ideas
+
+📫 **Email:** rajgogawale44@gmail.com  
+🔗 **LinkedIn:** https://www.linkedin.com/in/raj-g-b72951276/
 
 ---
 
-### 🛠️ Tech Stack & Tools
-**Languages:** Java, JavaScript, Python  
-**Web Technologies:** HTML, CSS, React.js, Node.js, Express.js  
-**Database Technologies:** MongoDB, MySQL  
-**Core Concepts:** OOP, DSA, REST APIs, SDLC, Agile  
-**Tools:** Git, GitHub, VS Code, IntelliJ, Postman  
+## 🛠️ Tech Stack
+
+### Languages
+- Java
+- JavaScript
+- Python
+
+### Backend & Web
+- Spring Boot
+- Node.js, Express.js
+- REST APIs, JWT Authentication
+- WebSockets
+
+### Frontend
+- React
+- HTML
+- CSS
+- Tailwind CSS
+
+### Databases
+- PostgreSQL
+- MongoDB
+- MySQL
+
+### Core CS
+- OOP
+- Data Structures & Algorithms
+- SDLC
+- Agile
+
+### Tools
+- Git & GitHub
+- IntelliJ IDEA
+- VS Code
+- Postman
+- Docker
 
 ---
 
-### 📌 Projects
-#### 🔹 Note-Making Application (MERN)
-A full-stack app with CRUD features, search, tagging, and rich text editing.
+## 📌 Projects
 
-#### 🔹 Animal Rescue Center Management System
-Web interface to manage animals, caretakers, and adoption workflows.
+### 🐾 AdoptMe — Animal Adoption Platform
+🔗 **Live Demo:** https://adopt-me-beige.vercel.app/
 
-#### 🔹 AR-Based Indoor Navigation System
-Built using AR and LiDAR to help users navigate indoor environments.
-
-### 🤝 Connect With Me
-📧 **Email:** rajgogawale44@gmail.com  
-🔗 **LinkedIn:** (https://www.linkedin.com/in/raj-g-b72951276/) 
+- Full-stack platform connecting adopters with individuals and NGOs
+- Implemented **role-based access control** (`USER`, `COMMON_LISTER`, `NGO_LISTER`)
+- Email OTP authentication using **SendGrid**
+- Multi-image pet listings using **Cloudinary**
+- Real-time chat using **WebSockets (SockJS + STOMP)**
+- Backend built with **Spring Boot, JPA/Hibernate, PostgreSQL**
 
 ---
 
-⭐ **If you like my work, consider giving a star to my repositories!**
+### 📝 Note-Making Application (MERN)
+🔗 **Live Demo:** https://mern-notes-app-pdjg.onrender.com/
+
+- Full-stack CRUD application for managing personal notes
+- Implemented **search and tagging** functionality
+- RESTful APIs using **Node.js, Express, MongoDB**
+- Clean separation of frontend and backend
+- Responsive UI built with **React**
+
+---
+
+### 🧭 AR-Based Indoor Navigation System
+- Academic project focused on **indoor campus navigation**
+- Utilized **Augmented Reality and LiDAR** concepts
+- Designed to assist users in navigating complex indoor spaces
+- Emphasized spatial mapping, usability, and problem-solving
+- Demonstrates engineering ability beyond traditional web applications
+
+---
+
+## 📈 What I’m Working Toward
+- Backend / full-stack software engineering roles
+- Strong **system design and scalability** understanding
+- Writing clean, production-quality code
+- Building applications that create **real-world impact**
+
+---
+
+⭐ *If you find my work useful, feel free to star the repositories!*
